@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rent Agreement | ApnaVakeel</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@300..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family:'Inter',sans-serif; background:#fefcf8; color:#1a2c3e; }
+    :root { --navy:#0a1c2f; --gold:#d4af37; --gold-dark:#b8902c; --border:#e9edf2; --shadow:0 20px 30px -12px rgba(0,0,0,0.08); }
+    .container { max-width:1280px; margin:0 auto; padding:0 24px; }
+    .header { background:var(--navy); color:white; padding:18px 0; border-bottom:3px solid var(--gold); position:sticky; top:0; z-index:100; }
+    .header .container { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:16px; }
+    .logo a { display:flex; align-items:center; gap:12px; text-decoration:none; color:white; }
+    .logo-icon { background:var(--gold); width:44px; height:44px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:24px; color:var(--navy); }
+    .logo-text h1 { font-size:1.7rem; }
+    .nav a { color:#eef2ff; margin-left:24px; text-decoration:none; font-weight:500; }
+    .nav a:hover { color:var(--gold); }
+    .page-header { background:linear-gradient(135deg,#f1f5f9,white); padding:40px 0 30px; border-bottom:1px solid var(--border); }
+    .page-header h1 { font-size:2.2rem; color:var(--navy); }
+    .service-content { padding:60px 0; display:grid; grid-template-columns:1fr 1fr; gap:48px; }
+    .info-box { background:white; border-radius:28px; padding:32px; box-shadow:var(--shadow); border:1px solid var(--border); }
+    .info-box h2 { font-size:1.7rem; color:var(--navy); border-left:5px solid var(--gold); padding-left:16px; margin-bottom:20px; }
+    .doc-list, .step-list { list-style:none; margin:20px 0; }
+    .doc-list li, .step-list li { margin-bottom:16px; display:flex; gap:12px; align-items:center; }
+    .doc-list i { color:var(--gold); width:28px; }
+    .step-number { background:var(--gold); color:var(--navy); font-weight:bold; width:32px; height:32px; border-radius:50%; display:inline-flex; align-items:center; justify-content:center; flex-shrink:0; }
+    .btn-google { background:var(--navy); color:white; padding:14px 28px; border-radius:40px; text-decoration:none; font-weight:600; display:inline-block; margin-top:20px; transition:0.2s; }
+    .btn-google:hover { background:var(--gold); color:var(--navy); }
+    .contact-sidebar { background:#f8fafc; border-radius:28px; padding:28px; margin-top:32px; text-align:center; }
+    .footer { background:var(--navy); color:#cbd5e1; text-align:center; padding:40px 0; margin-top:40px; }
+    @media (max-width:860px) { .service-content { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <header class="header"><div class="container"><div class="logo"><a href="index.html"><div class="logo-icon"><i class="fas fa-gavel"></i></div><div class="logo-text"><h1>ApnaVakeel</h1></div></a></div><div class="nav"><a href="index.html">Home</a><a href="index.html#services">Services</a><a href="#contact">Contact</a></div></div></header>
+  <div class="page-header"><div class="container"><h1>Rent Agreement (Notarised / Registered)</h1><p>Legally valid rental agreements for residential & commercial properties.</p></div></div>
+  <div class="container service-content">
+    <div class="info-box"><h2>📄 Required Documents</h2><ul class="doc-list"><li><i class="fas fa-id-card"></i> Landlord & Tenant ID proof (Aadhar, Voter ID)</li><li><i class="fas fa-map-marker-alt"></i> Property address proof (tax receipt, utility bill)</li><li><i class="fas fa-file-invoice"></i> Previous rent agreement (if renewal)</li><li><i class="fas fa-rupee-sign"></i> Rent amount, security deposit, term details</li></ul><h2>✍️ How We Help</h2><ul class="step-list"><li><span class="step-number">1</span> Submit details via Google Form</li><li><span class="step-number">2</span> Draft agreement within 24 hours</li><li><span class="step-number">3</span> Review & revisions (2 rounds)</li><li><span class="step-number">4</span> Final notarised/registered copy delivery</li></ul><a href="#" class="btn-google" target="_blank"><i class="fab fa-google"></i> Fill Google Form to Request Service</a><p style="font-size:0.8rem; margin-top:12px;">* Replace "#" with actual Google Form link</p></div>
+    <div class="info-box" id="contact"><h2>📞 Contact Us</h2><div class="contact-sidebar" style="background:none; padding:0;"><p><i class="fas fa-envelope" style="color:var(--gold);"></i> info@apnavakeel.com</p><p><i class="fas fa-phone-alt" style="color:var(--gold);"></i> +91 63882 93703</p><p>Mon–Sat, 10 AM – 7 PM</p></div></div>
+  </div>
+  <footer class="footer"><div class="container"><p>© 2025 ApnaVakeel | <a href="index.html">Home</a></p></div></footer>
+</body>
+</html>
